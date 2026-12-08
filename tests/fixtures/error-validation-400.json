@@ -1,0 +1,11 @@
+{
+  "errors": [
+    {
+      "message": "invalid input value at `$input.limit`: found JSON string for GraphQL type `Int`",
+      "extensions": {
+        "name": "input",
+        "code": "VALIDATION_INVALID_TYPE_VARIABLE"
+      }
+    }
+  ]
+}

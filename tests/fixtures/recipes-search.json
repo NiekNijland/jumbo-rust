@@ -1,0 +1,52 @@
+{
+  "data": {
+    "searchRecipes": {
+      "count": 823,
+      "start": 0,
+      "items": [
+        {
+          "id": "1001408",
+          "title": "Pasta met Coquilles",
+          "time": 20,
+          "link": "/recepten/pasta-met-coquilles-1001408",
+          "numberOfIngredients": 13,
+          "numberOfPersons": 4,
+          "calories": 0,
+          "course": "hoofdgerecht",
+          "rating": {
+            "count": 0,
+            "value": 0
+          }
+        },
+        {
+          "id": "1001409",
+          "title": "Ravioli pompoen",
+          "time": 20,
+          "link": "/recepten/ravioli-pompoen-1001409",
+          "numberOfIngredients": 8,
+          "numberOfPersons": 4,
+          "calories": 0,
+          "course": "tussengerecht",
+          "rating": {
+            "count": 0,
+            "value": 0
+          }
+        },
+        {
+          "id": "1001251",
+          "title": "Herfstdip met kaneel ",
+          "time": 15,
+          "link": "/recepten/herfstdip-met-kaneel--1001251",
+          "numberOfIngredients": 12,
+          "numberOfPersons": 4,
+          "calories": 0,
+          "course": "bijgerecht",
+          "rating": {
+            "count": 1,
+            "value": 3
+          }
+        }
+      ]
+    }
+  }
+}

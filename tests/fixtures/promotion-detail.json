@@ -1,0 +1,39 @@
+{
+  "data": {
+    "promotion": {
+      "id": "3022915",
+      "title": "Alle Wapenaer 48+ kaas stukken",
+      "group": "Week",
+      "isKiesAndMix": false,
+      "url": "/aanbiedingen/alle-wapenaer-48+-kaas-stukken/3022915",
+      "start": {
+        "iso": "2026-12-02T00:01:00+01:00"
+      },
+      "end": {
+        "iso": "2026-12-08T23:59:59+01:00"
+      },
+      "tags": [
+        {
+          "text": "1+1 gratis"
+        }
+      ],
+      "products": [
+        {
+          "sku": "584567KGR"
+        },
+        {
+          "sku": "337890KGR"
+        },
+        {
+          "sku": "532616KGR"
+        },
+        {
+          "sku": "337888KGR"
+        },
+        {
+          "sku": "584558KGR"
+        }
+      ]
+    }
+  }
+}

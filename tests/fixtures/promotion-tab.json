@@ -1,0 +1,109 @@
+{
+  "data": {
+    "promotionTab": {
+      "id": "actieprijs",
+      "runtimes": [
+        {
+          "id": "actieprijs_20261202-20261208",
+          "title": "Nu in de aanbieding",
+          "shortTitle": "Nu geldig",
+          "sections": [
+            {
+              "promotions": [
+                {
+                  "id": "wa45_spellen",
+                  "title": "Samen spellen spelen",
+                  "subtitle": "Kies bij aankoop vanaf 50 euro bij je online boodschappen één spel naar keuze met 50% korting",
+                  "tags": [
+                    {
+                      "text": "50% korting"
+                    },
+                    {
+                      "text": "Online spellen spelen"
+                    }
+                  ],
+                  "url": "/aanbiedingen/samen-spellen-spelen/wa45_spellen"
+                },
+                {
+                  "id": "3022726",
+                  "title": "Alle gourmet of pizzarette",
+                  "subtitle": null,
+                  "tags": [
+                    {
+                      "text": "5 voor 10,00"
+                    }
+                  ],
+                  "url": "/aanbiedingen/alle-gourmet-of-pizzarette/3022726"
+                },
+                {
+                  "id": "3022915",
+                  "title": "Alle Wapenaer 48+ kaas stukken",
+                  "subtitle": null,
+                  "tags": [
+                    {
+                      "text": "1+1 gratis"
+                    }
+                  ],
+                  "url": "/aanbiedingen/alle-wapenaer-48+-kaas-stukken/3022915"
+                }
+              ]
+            },
+            {
+              "promotions": []
+            }
+          ]
+        },
+        {
+          "id": "actieprijs_20261209-20261213",
+          "title": "Woensdag in de aanbieding",
+          "shortTitle": "Vanaf woensdag",
+          "sections": [
+            {
+              "promotions": [
+                {
+                  "id": "wa45_spellen",
+                  "title": "Samen spellen spelen",
+                  "subtitle": "Kies bij aankoop vanaf 50 euro bij je online boodschappen één spel naar keuze met 50% korting",
+                  "tags": [
+                    {
+                      "text": "50% korting"
+                    },
+                    {
+                      "text": "Online spellen spelen"
+                    }
+                  ],
+                  "url": "/aanbiedingen/samen-spellen-spelen/wa45_spellen"
+                },
+                {
+                  "id": "3022726",
+                  "title": "Alle gourmet of pizzarette",
+                  "subtitle": null,
+                  "tags": [
+                    {
+                      "text": "5 voor 10,00"
+                    }
+                  ],
+                  "url": "/aanbiedingen/alle-gourmet-of-pizzarette/3022726"
+                },
+                {
+                  "id": "3023259",
+                  "title": "OLA Viennetta",
+                  "subtitle": "Verpakking à 650 ml",
+                  "tags": [
+                    {
+                      "text": "1+1 gratis"
+                    }
+                  ],
+                  "url": "/aanbiedingen/ola-viennetta/3023259"
+                }
+              ]
+            },
+            {
+              "promotions": []
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

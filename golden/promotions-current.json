@@ -1,0 +1,76 @@
+[
+  {
+    "id": "actieprijs_20261202-20261208",
+    "title": "Nu in de aanbieding",
+    "shortTitle": "Nu geldig",
+    "startsOn": "2026-12-02",
+    "endsOn": "2026-12-08",
+    "promotions": [
+      {
+        "id": "wa45_spellen",
+        "title": "Samen spellen spelen",
+        "subtitle": "Kies bij aankoop vanaf 50 euro bij je online boodschappen één spel naar keuze met 50% korting",
+        "tags": [
+          "50% korting",
+          "Online spellen spelen"
+        ],
+        "url": "https://www.jumbo.com/aanbiedingen/samen-spellen-spelen/wa45_spellen"
+      },
+      {
+        "id": "3022726",
+        "title": "Alle gourmet of pizzarette",
+        "subtitle": null,
+        "tags": [
+          "5 voor 10,00"
+        ],
+        "url": "https://www.jumbo.com/aanbiedingen/alle-gourmet-of-pizzarette/3022726"
+      },
+      {
+        "id": "3022915",
+        "title": "Alle Wapenaer 48+ kaas stukken",
+        "subtitle": null,
+        "tags": [
+          "1+1 gratis"
+        ],
+        "url": "https://www.jumbo.com/aanbiedingen/alle-wapenaer-48+-kaas-stukken/3022915"
+      }
+    ]
+  },
+  {
+    "id": "actieprijs_20261209-20261213",
+    "title": "Woensdag in de aanbieding",
+    "shortTitle": "Vanaf woensdag",
+    "startsOn": "2026-12-09",
+    "endsOn": "2026-12-13",
+    "promotions": [
+      {
+        "id": "wa45_spellen",
+        "title": "Samen spellen spelen",
+        "subtitle": "Kies bij aankoop vanaf 50 euro bij je online boodschappen één spel naar keuze met 50% korting",
+        "tags": [
+          "50% korting",
+          "Online spellen spelen"
+        ],
+        "url": "https://www.jumbo.com/aanbiedingen/samen-spellen-spelen/wa45_spellen"
+      },
+      {
+        "id": "3022726",
+        "title": "Alle gourmet of pizzarette",
+        "subtitle": null,
+        "tags": [
+          "5 voor 10,00"
+        ],
+        "url": "https://www.jumbo.com/aanbiedingen/alle-gourmet-of-pizzarette/3022726"
+      },
+      {
+        "id": "3023259",
+        "title": "OLA Viennetta",
+        "subtitle": "Verpakking à 650 ml",
+        "tags": [
+          "1+1 gratis"
+        ],
+        "url": "https://www.jumbo.com/aanbiedingen/ola-viennetta/3023259"
+      }
+    ]
+  }
+]

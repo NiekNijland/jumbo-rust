@@ -1,0 +1,82 @@
+{
+  "data": {
+    "searchProducts": {
+      "count": 21,
+      "start": 0,
+      "products": [
+        {
+          "sku": "590300PAK",
+          "title": "Campina Verse Halfvolle Melk Voordeelpak 1,5 L",
+          "subtitle": "1.5 liter",
+          "brand": "Campina",
+          "link": "/producten/campina-verse-halfvolle-melk-voordeelpak-1,5-l-590300PAK",
+          "image": "https://www.jumbo.com/dam-images/fit-in/360x360/Products/27102025_1761557574402_1761557578943_8712800006398_1.png",
+          "weightMeasure": "ml",
+          "netContent": 1500.0,
+          "availability": {
+            "isAvailable": true,
+            "reason": null
+          },
+          "price": {
+            "price": 189,
+            "promoPrice": null,
+            "pricePerUnit": {
+              "price": 126,
+              "quantity": "1",
+              "unit": "l"
+            }
+          },
+          "promotions": []
+        },
+        {
+          "sku": "498518PAK",
+          "title": "Jumbo Verse Halfvolle Melk 1 L",
+          "subtitle": "1 L",
+          "brand": "Jumbo",
+          "link": "/producten/jumbo-verse-halfvolle-melk-1-l-498518PAK",
+          "image": "https://www.jumbo.com/dam-images/fit-in/360x360/Products/10092026_1789058721732_1789058729056_8717228611711_596.png",
+          "weightMeasure": "ml",
+          "netContent": 1000.0,
+          "availability": {
+            "isAvailable": true,
+            "reason": null
+          },
+          "price": {
+            "price": 129,
+            "promoPrice": null,
+            "pricePerUnit": {
+              "price": 129,
+              "quantity": "1",
+              "unit": "l"
+            }
+          },
+          "promotions": []
+        },
+        {
+          "sku": "74004PAK",
+          "title": "Campina Verse Halfvolle Melk Voordeelpak 2,4 L",
+          "subtitle": "2.4 liter",
+          "brand": "Campina",
+          "link": "/producten/campina-verse-halfvolle-melk-voordeelpak-2,4-l-74004PAK",
+          "image": "https://www.jumbo.com/dam-images/fit-in/360x360/Products/27102025_1761557573975_1761557579596_8712800006961_1.png",
+          "weightMeasure": "ml",
+          "netContent": 2400.0,
+          "availability": {
+            "isAvailable": true,
+            "reason": null
+          },
+          "price": {
+            "price": 279,
+            "promoPrice": null,
+            "pricePerUnit": {
+              "price": 116,
+              "quantity": "1",
+              "unit": "l"
+            }
+          },
+          "promotions": []
+        }
+      ]
+    }
+  }
+}

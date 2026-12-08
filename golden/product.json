@@ -1,0 +1,126 @@
+{
+  "sku": "771364CAN",
+  "title": "Jumbo Halfvolle Melk 2 L",
+  "subtitle": "2 L",
+  "brand": "Jumbo",
+  "url": "https://www.jumbo.com/producten/jumbo-halfvolle-melk-2-l-771364CAN",
+  "imageUrl": "https://www.jumbo.com/dam-images/fit-in/360x360/Products/04062026_1780558413640_1780558416607_8717228611803_1.png",
+  "priceCents": 199,
+  "promoPriceCents": null,
+  "unitPrice": {
+    "priceCents": 100,
+    "unit": "l",
+    "quantity": "1"
+  },
+  "available": true,
+  "availabilityReason": null,
+  "promotions": [],
+  "weightMeasure": "ml",
+  "netContent": 2000.0,
+  "ean": "8717228611803",
+  "categories": [
+    {
+      "id": "SG8",
+      "name": "Zuivel, boter en eieren",
+      "path": "/producten/zuivel,-boter-en-eieren/"
+    },
+    {
+      "id": "SG8HG1_1",
+      "name": "Verse melk",
+      "path": "/producten/zuivel,-boter-en-eieren/verse-melk/"
+    },
+    {
+      "id": "1460967906576",
+      "name": "Halfvolle melk",
+      "path": "/producten/zuivel,-boter-en-eieren/verse-melk/halfvolle-melk/"
+    }
+  ],
+  "rootCategory": "Zuivel, boter en eieren",
+  "ingredients": [
+    "Halfvolle MELK"
+  ],
+  "allergens": {
+    "contains": [
+      "melk",
+      "lactose"
+    ],
+    "mayContain": []
+  },
+  "storage": "Gekoeld bewaren (max. 7°C). Na openen beperkt houdbaar.",
+  "nutrition": {
+    "columns": [
+      "Voedingswaarden",
+      "Per 100 g",
+      "Per 250 ml"
+    ],
+    "rows": [
+      [
+        "Energie",
+        "200.0 kJ",
+        "501.0 kJ"
+      ],
+      [
+        "",
+        "48.0 kCal",
+        "119.0 kCal"
+      ],
+      [
+        "Vetten",
+        "1.6 g",
+        "4.0 g"
+      ],
+      [
+        "waarvan verzadigde vetzuren",
+        "1.0 g",
+        "2.5 g"
+      ],
+      [
+        "Koolhydraten",
+        "4.6 g",
+        "11.5 g"
+      ],
+      [
+        "waarvan suikers",
+        "4.6 g",
+        "11.5 g"
+      ],
+      [
+        "Eiwitten",
+        "3.7 g",
+        "9.25 g"
+      ],
+      [
+        "Zout",
+        "0.1 g",
+        "0.25 g"
+      ],
+      [
+        "Sodium",
+        "0.04 g",
+        "0.1 g"
+      ]
+    ]
+  },
+  "nutriScore": null,
+  "images": [
+    {
+      "url": "https://www.jumbo.com/dam-images/fit-in/720x720/Products/04062026_1780558413640_1780558416607_8717228611803_1.png",
+      "type": "IDShot"
+    },
+    {
+      "url": "https://www.jumbo.com/dam-images/fit-in/720x720/Products/04062026_1780558413640_1780558419932_8717228611803_9.png",
+      "type": "AngledFrontLeftTop"
+    }
+  ],
+  "manufacturer": {
+    "address": "Jumbo Supermarkten B.V.\nAntwoordnummer 10072, 5460 VB Veghel, Nederland\n",
+    "phone": "0800-0220161",
+    "website": "Jumbo.com"
+  },
+  "quantity": {
+    "min": 1.0,
+    "max": 99.0,
+    "step": 1.0,
+    "default": 1.0
+  }
+}

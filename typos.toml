@@ -1,0 +1,7 @@
+[files]
+extend-exclude = ["tests/fixtures/**", "golden/**", "Cargo.lock"]
+
+[default.extend-words]
+Supermarkten = "Supermarkten"
+Alle = "Alle"
+BA = "BA"

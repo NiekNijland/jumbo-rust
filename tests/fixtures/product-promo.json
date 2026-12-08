@@ -1,0 +1,145 @@
+{
+  "data": {
+    "product": {
+      "sku": "74004DSL",
+      "title": "Campina Halfvolle Melk Voordeelpack 4 x 2.4 L",
+      "subtitle": "4 x 2.4 liter",
+      "brand": "Campina",
+      "link": "/producten/campina-halfvolle-melk-voordeelpack-4-x-24-l-74004DSL",
+      "image": "https://www.jumbo.com/dam-images/fit-in/360x360/Products/09082023_1691584705169_1691584718949_8712800537243_1.png",
+      "weightMeasure": "ml",
+      "netContent": 9600.0,
+      "ean": "8712800537243",
+      "rootCategory": "Zuivel, boter en eieren",
+      "categories": [
+        {
+          "id": "SG8",
+          "name": "Zuivel, boter en eieren",
+          "path": "/producten/zuivel,-boter-en-eieren/"
+        },
+        {
+          "id": "SG8HG1_1",
+          "name": "Verse melk",
+          "path": "/producten/zuivel,-boter-en-eieren/verse-melk/"
+        },
+        {
+          "id": "1460967906576",
+          "name": "Halfvolle melk",
+          "path": "/producten/zuivel,-boter-en-eieren/verse-melk/halfvolle-melk/"
+        }
+      ],
+      "ingredients": [
+        "Ingrediënten:"
+      ],
+      "storage": "Gekoeld bewaren (max. 7 °C). Na openen beperkt houdbaar.",
+      "productAllergens": {
+        "contains": [
+          "melk"
+        ],
+        "mayContain": []
+      },
+      "nutritionsTable": {
+        "columns": [
+          "Voedingswaarden",
+          null,
+          "Per 100 ml",
+          "Per 100 ml, %ADH",
+          "Per 200 ml",
+          "Per 200 ml, %ADH"
+        ],
+        "rows": [
+          [
+            "Energie",
+            "",
+            "202.0 kJ",
+            "",
+            "404.0 kJ",
+            "5.0%"
+          ],
+          [
+            "",
+            "",
+            "48.0 kCal",
+            "",
+            "96.0 kCal",
+            "5.0%"
+          ],
+          [
+            "Vetten",
+            "",
+            "1.5 g",
+            "",
+            "3.0 g",
+            "4.0%"
+          ],
+          [
+            "waarvan verzadigde vetzuren",
+            "",
+            "1.1 g",
+            "",
+            "2.2 g",
+            "11.0%"
+          ],
+          [
+            "Koolhydraten",
+            "",
+            "4.8 g",
+            "",
+            "9.6 g",
+            "4.0%"
+          ]
+        ]
+      },
+      "nutriScore": null,
+      "images": [
+        {
+          "image": "https://www.jumbo.com/dam-images/fit-in/720x720/Products/09082023_1691584705169_1691584718949_8712800537243_1.png",
+          "type": "IDShot"
+        }
+      ],
+      "manufacturer": {
+        "address": "FrieslandCampina\nConsumentenservice\nAntwoordnummer 390,\n3800 VB Amersfoort",
+        "phone": "0800-0765",
+        "website": "www.campina.nl/contact"
+      },
+      "availability": {
+        "isAvailable": true,
+        "reason": null
+      },
+      "price": {
+        "price": 1116,
+        "promoPrice": 1004,
+        "pricePerUnit": {
+          "price": 105,
+          "quantity": "1",
+          "unit": "l"
+        }
+      },
+      "promotions": [
+        {
+          "id": "3024022",
+          "tags": [
+            {
+              "text": "10% korting"
+            },
+            {
+              "text": "Alleen online"
+            }
+          ],
+          "start": {
+            "iso": "2026-12-02T00:01:00+01:00"
+          },
+          "end": {
+            "iso": "2026-12-27T23:59:59+01:00"
+          }
+        }
+      ],
+      "quantityDetails": {
+        "maxAmount": 99.0,
+        "minAmount": 1.0,
+        "stepAmount": 1.0,
+        "defaultAmount": 1.0
+      }
+    }
+  }
+}

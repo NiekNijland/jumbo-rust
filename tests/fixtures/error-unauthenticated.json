@@ -1,0 +1,36 @@
+{
+  "data": null,
+  "errors": [
+    {
+      "message": "401: Unauthorized",
+      "locations": [
+        {
+          "line": 1,
+          "column": 3
+        }
+      ],
+      "path": [
+        "checkoutDeliveryPeriods"
+      ],
+      "extensions": {
+        "code": "UNAUTHENTICATED",
+        "response": {
+          "url": "http://checkout-service.checkout-service/delivery-periods",
+          "status": 401,
+          "statusText": "Unauthorized",
+          "body": ""
+        },
+        "stacktrace": [
+          "GraphQLError: 401: Unauthorized",
+          "    at i.errorFromResponse (/opt/app/node_modules/@apollo/datasource-rest/dist/RESTDataSource.js:94:16)",
+          "    at i.throwIfResponseIsError (/opt/app/node_modules/@apollo/datasource-rest/dist/RESTDataSource.js:91:26)",
+          "    at /opt/app/node_modules/@apollo/datasource-rest/dist/RESTDataSource.js:202:32",
+          "    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)",
+          "    at async i.fetch (/opt/app/node_modules/@apollo/datasource-rest/dist/RESTDataSource.js:234:56)",
+          "    at async i.get (/opt/app/node_modules/@apollo/datasource-rest/dist/RESTDataSource.js:114:17)"
+        ],
+        "service": "checkout"
+      }
+    }
+  ]
+}

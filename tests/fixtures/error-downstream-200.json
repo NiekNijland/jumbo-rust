@@ -1,0 +1,22 @@
+{
+  "errors": [
+    {
+      "message": "Failed to fetch from Subgraph 'product-search'.",
+      "extensions": {
+        "errors": [
+          {
+            "message": "/searchProducts/input/searchTerms must not be blank",
+            "path": [
+              "searchProducts"
+            ],
+            "extensions": {
+              "code": "DOWNSTREAM_SERVICE_ERROR"
+            }
+          }
+        ],
+        "serviceName": "product-search"
+      }
+    }
+  ],
+  "data": null
+}

@@ -1,0 +1,54 @@
+{
+  "id": "1001408",
+  "title": "Pasta met Coquilles",
+  "description": "Linguine met coquilles, knoflookroomsaus en krokante pangrattato",
+  "minutes": 20,
+  "course": "hoofdgerecht",
+  "dishType": "pasta",
+  "numberOfPersons": 4,
+  "imageUrl": "https://recipe-service.prod.cloud.jumbo.com/recipes/1001408/Pasta-met-Coquilles_1001408-0_560x560",
+  "url": "https://www.jumbo.com/recepten/pasta-met-coquilles-1001408",
+  "steps": [
+    "Maak de pangrattato. Verhit 2 el olijfolie in een koekenpan en bak de panko samen met 1 fijngesneden teen knoflook rustig goudbruin en krokant. Haal van het vuur en meng de citroenzeste erdoor. Breng op smaak met een klein beetje zout.",
+    "Fruit 2 fijngesneden tenen knoflook kort in 1 el olijfolie zonder ze te laten kleuren. Blus af met de witte wijn en laat ongeveer voor de helft inkoken. Voeg de room en kappertjes toe en laat enkele minuten zachtjes inkoken. Breng op smaak met peper, zout en een klein scheutje citroensap."
+  ],
+  "tip": "",
+  "utensils": [],
+  "ingredients": [
+    {
+      "quantity": "320 g",
+      "name": "linguine",
+      "product": {
+        "sku": "83575ZK",
+        "title": "Grand'Italia Linguine all'Uovo 500 g",
+        "priceCents": 249,
+        "promoPriceCents": null
+      }
+    },
+    {
+      "quantity": "20 stuks",
+      "name": "coquilles",
+      "product": null
+    },
+    {
+      "quantity": "4 el",
+      "name": "olijfolie ",
+      "product": {
+        "sku": "418267FLS",
+        "title": "Jumbo Olijfolie Mild 250 ml",
+        "priceCents": 299,
+        "promoPriceCents": null
+      }
+    },
+    {
+      "quantity": "1 klontje",
+      "name": "roomboter ",
+      "product": {
+        "sku": "763191PAK",
+        "title": "Roomboter Ongezouten 250 g",
+        "priceCents": 99,
+        "promoPriceCents": null
+      }
+    }
+  ]
+}

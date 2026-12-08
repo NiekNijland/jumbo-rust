@@ -1,0 +1,66 @@
+{
+  "data": {
+    "categoriesTree": [
+      {
+        "name": "Kerst",
+        "seoURL": "/inspiratie/kerst/assortiment",
+        "children": null
+      },
+      {
+        "name": "Jumbo Specials",
+        "seoURL": "/inspiratie/jumbo-specials",
+        "children": null
+      },
+      {
+        "name": "Aardappelen, groente en fruit",
+        "seoURL": "/producten/aardappelen,-groente-en-fruit/",
+        "children": [
+          {
+            "name": "Kerst",
+            "seoURL": "/producten/aardappelen,-groente-en-fruit/kerst/",
+            "children": null
+          },
+          {
+            "name": "Snackgroente",
+            "seoURL": "/producten/aardappelen,-groente-en-fruit/snackgroente/",
+            "children": null
+          },
+          {
+            "name": "Aardappelen",
+            "seoURL": "/producten/aardappelen,-groente-en-fruit/aardappelen/",
+            "children": [
+              {
+                "name": "Ongeschilde aardappelen",
+                "seoURL": "/producten/aardappelen,-groente-en-fruit/aardappelen/ongeschilde-aardappelen/",
+                "children": [
+                  {
+                    "name": "Vastkokende aardappelen",
+                    "seoURL": "/producten/aardappelen,-groente-en-fruit/aardappelen/ongeschilde-aardappelen/vastkokende-aardappelen/"
+                  },
+                  {
+                    "name": "Kruimige aardappelen",
+                    "seoURL": "/producten/aardappelen,-groente-en-fruit/aardappelen/ongeschilde-aardappelen/kruimige-aardappelen/"
+                  }
+                ]
+              },
+              {
+                "name": "Geschilde aardappelen",
+                "seoURL": "/producten/aardappelen,-groente-en-fruit/aardappelen/geschilde-aardappelen/",
+                "children": [
+                  {
+                    "name": "Krieltjes",
+                    "seoURL": "/producten/aardappelen,-groente-en-fruit/aardappelen/geschilde-aardappelen/krieltjes/"
+                  },
+                  {
+                    "name": "Blokjes",
+                    "seoURL": "/producten/aardappelen,-groente-en-fruit/aardappelen/geschilde-aardappelen/blokjes/"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

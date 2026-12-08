@@ -1,0 +1,43 @@
+{
+  "recipes": [
+    {
+      "id": "1001408",
+      "title": "Pasta met Coquilles",
+      "minutes": 20,
+      "url": "https://www.jumbo.com/recepten/pasta-met-coquilles-1001408",
+      "numberOfIngredients": 13,
+      "numberOfPersons": 4,
+      "calories": 0,
+      "course": "hoofdgerecht",
+      "ratingValue": 0,
+      "ratingCount": 0
+    },
+    {
+      "id": "1001409",
+      "title": "Ravioli pompoen",
+      "minutes": 20,
+      "url": "https://www.jumbo.com/recepten/ravioli-pompoen-1001409",
+      "numberOfIngredients": 8,
+      "numberOfPersons": 4,
+      "calories": 0,
+      "course": "tussengerecht",
+      "ratingValue": 0,
+      "ratingCount": 0
+    },
+    {
+      "id": "1001251",
+      "title": "Herfstdip met kaneel ",
+      "minutes": 15,
+      "url": "https://www.jumbo.com/recepten/herfstdip-met-kaneel--1001251",
+      "numberOfIngredients": 12,
+      "numberOfPersons": 4,
+      "calories": 0,
+      "course": "bijgerecht",
+      "ratingValue": 3,
+      "ratingCount": 1
+    }
+  ],
+  "count": 823,
+  "offset": 0,
+  "limit": 3
+}

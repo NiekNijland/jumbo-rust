@@ -1,0 +1,66 @@
+[
+  {
+    "name": "Kerst",
+    "path": "/inspiratie/kerst/assortiment",
+    "children": []
+  },
+  {
+    "name": "Jumbo Specials",
+    "path": "/inspiratie/jumbo-specials",
+    "children": []
+  },
+  {
+    "name": "Aardappelen, groente en fruit",
+    "path": "/producten/aardappelen,-groente-en-fruit/",
+    "children": [
+      {
+        "name": "Kerst",
+        "path": "/producten/aardappelen,-groente-en-fruit/kerst/",
+        "children": []
+      },
+      {
+        "name": "Snackgroente",
+        "path": "/producten/aardappelen,-groente-en-fruit/snackgroente/",
+        "children": []
+      },
+      {
+        "name": "Aardappelen",
+        "path": "/producten/aardappelen,-groente-en-fruit/aardappelen/",
+        "children": [
+          {
+            "name": "Ongeschilde aardappelen",
+            "path": "/producten/aardappelen,-groente-en-fruit/aardappelen/ongeschilde-aardappelen/",
+            "children": [
+              {
+                "name": "Vastkokende aardappelen",
+                "path": "/producten/aardappelen,-groente-en-fruit/aardappelen/ongeschilde-aardappelen/vastkokende-aardappelen/",
+                "children": []
+              },
+              {
+                "name": "Kruimige aardappelen",
+                "path": "/producten/aardappelen,-groente-en-fruit/aardappelen/ongeschilde-aardappelen/kruimige-aardappelen/",
+                "children": []
+              }
+            ]
+          },
+          {
+            "name": "Geschilde aardappelen",
+            "path": "/producten/aardappelen,-groente-en-fruit/aardappelen/geschilde-aardappelen/",
+            "children": [
+              {
+                "name": "Krieltjes",
+                "path": "/producten/aardappelen,-groente-en-fruit/aardappelen/geschilde-aardappelen/krieltjes/",
+                "children": []
+              },
+              {
+                "name": "Blokjes",
+                "path": "/producten/aardappelen,-groente-en-fruit/aardappelen/geschilde-aardappelen/blokjes/",
+                "children": []
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

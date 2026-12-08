@@ -1,0 +1,80 @@
+[
+  {
+    "sku": "778088ZK",
+    "title": "HEMA Lange Kaarsen Olijfgroen 12 Stuks",
+    "subtitle": null,
+    "brand": "Hema",
+    "url": "https://www.jumbo.com/producten/hema-lange-kaarsen-olijfgroen-12-stuks-778088ZK",
+    "imageUrl": "https://www.jumbo.com/dam-images/fit-in/360x360/Products/06112026_1793982754893_1793982759983_8721245473535_1.png",
+    "priceCents": 749,
+    "promoPriceCents": null,
+    "unitPrice": {
+      "priceCents": 62,
+      "unit": "pieces",
+      "quantity": "1"
+    },
+    "available": true,
+    "availabilityReason": null,
+    "promotions": [
+      {
+        "id": "3024851",
+        "tags": [
+          "2+1 gratis"
+        ],
+        "startsAt": "2026-12-02T00:01:00+01:00",
+        "endsAt": "2026-12-13T23:59:59+01:00"
+      }
+    ],
+    "weightMeasure": "pieces",
+    "netContent": 12.0
+  },
+  {
+    "sku": "429024KGR",
+    "title": "Jumbo Kruidnagel Procureur Rollade ca. 900 g",
+    "subtitle": "900 g",
+    "brand": "Jumbo",
+    "url": "https://www.jumbo.com/producten/jumbo-kruidnagel-procureur-rollade-ca-900-g-429024KGR",
+    "imageUrl": "https://www.jumbo.com/dam-images/fit-in/360x360/Products/2376127000000PROCUREURROLLADEKRUIDNAGELtransparant49a7d241-3a04-4846-a8e9-bcc035c3d73b-1793195248002.png",
+    "priceCents": 799,
+    "promoPriceCents": null,
+    "unitPrice": {
+      "priceCents": 888,
+      "unit": "kg",
+      "quantity": "1"
+    },
+    "available": true,
+    "availabilityReason": null,
+    "promotions": [
+      {
+        "id": "wa49_rollade",
+        "tags": [
+          "7,99 per 900 gram"
+        ],
+        "startsAt": "2026-12-02T00:01:00+01:00",
+        "endsAt": "2026-12-27T23:59:59+01:00"
+      }
+    ],
+    "weightMeasure": "g",
+    "netContent": 1000.0
+  },
+  {
+    "sku": "771364CAN",
+    "title": "Jumbo Halfvolle Melk 2 L",
+    "subtitle": "2 L",
+    "brand": "Jumbo",
+    "url": "https://www.jumbo.com/producten/jumbo-halfvolle-melk-2-l-771364CAN",
+    "imageUrl": "https://www.jumbo.com/dam-images/fit-in/360x360/Products/04062026_1780558413640_1780558416607_8717228611803_1.png",
+    "priceCents": 199,
+    "promoPriceCents": null,
+    "unitPrice": {
+      "priceCents": 100,
+      "unit": "l",
+      "quantity": "1"
+    },
+    "available": true,
+    "availabilityReason": null,
+    "promotions": [],
+    "weightMeasure": "ml",
+    "netContent": 2000.0
+  }
+]

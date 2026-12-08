@@ -1,0 +1,288 @@
+{
+  "stores": [
+    {
+      "id": "8041",
+      "name": "Jumbo Utrecht Vredenburg",
+      "url": "https://www.jumbo.com/winkel/utrecht/jumbo-utrecht-vredenburg",
+      "street": "Vredenburg",
+      "houseNumber": "9",
+      "city": "UTRECHT",
+      "postalCode": "3511BA",
+      "latitude": 52.09271,
+      "longitude": 5.115,
+      "distanceKm": 0.55,
+      "openingHours": {
+        "monday": {
+          "opensAtUtc": "07:00",
+          "closesAtUtc": "19:00",
+          "opensAt": "08:00",
+          "closesAt": "20:00"
+        },
+        "tuesday": {
+          "opensAtUtc": "07:00",
+          "closesAtUtc": "19:00",
+          "opensAt": "08:00",
+          "closesAt": "20:00"
+        },
+        "wednesday": {
+          "opensAtUtc": "07:00",
+          "closesAtUtc": "19:00",
+          "opensAt": "08:00",
+          "closesAt": "20:00"
+        },
+        "thursday": {
+          "opensAtUtc": "07:00",
+          "closesAtUtc": "19:00",
+          "opensAt": "08:00",
+          "closesAt": "20:00"
+        },
+        "friday": {
+          "opensAtUtc": "07:00",
+          "closesAtUtc": "19:00",
+          "opensAt": "08:00",
+          "closesAt": "20:00"
+        },
+        "saturday": {
+          "opensAtUtc": "07:00",
+          "closesAtUtc": "19:00",
+          "opensAt": "08:00",
+          "closesAt": "20:00"
+        },
+        "sunday": {
+          "opensAtUtc": "09:00",
+          "closesAtUtc": "19:00",
+          "opensAt": "10:00",
+          "closesAt": "20:00"
+        }
+      },
+      "exceptions": [],
+      "homeDelivery": false,
+      "collection": false,
+      "inStore": false,
+      "locationType": "SUPERMARKET",
+      "phone": null,
+      "facilities": null
+    },
+    {
+      "id": "4735",
+      "name": "Jumbo Utrecht Rijnkade",
+      "url": "https://www.jumbo.com/winkel/utrecht/jumbo-utrecht-rijnkade",
+      "street": "Rijnkade",
+      "houseNumber": "6",
+      "city": "UTRECHT",
+      "postalCode": "3511LC",
+      "latitude": 52.089467,
+      "longitude": 5.115441,
+      "distanceKm": 0.58,
+      "openingHours": {
+        "monday": {
+          "opensAtUtc": "07:00",
+          "closesAtUtc": "20:00",
+          "opensAt": "08:00",
+          "closesAt": "21:00"
+        },
+        "tuesday": {
+          "opensAtUtc": "07:00",
+          "closesAtUtc": "20:00",
+          "opensAt": "08:00",
+          "closesAt": "21:00"
+        },
+        "wednesday": {
+          "opensAtUtc": "07:00",
+          "closesAtUtc": "20:00",
+          "opensAt": "08:00",
+          "closesAt": "21:00"
+        },
+        "thursday": {
+          "opensAtUtc": "07:00",
+          "closesAtUtc": "20:00",
+          "opensAt": "08:00",
+          "closesAt": "21:00"
+        },
+        "friday": {
+          "opensAtUtc": "07:00",
+          "closesAtUtc": "20:00",
+          "opensAt": "08:00",
+          "closesAt": "21:00"
+        },
+        "saturday": {
+          "opensAtUtc": "07:00",
+          "closesAtUtc": "20:00",
+          "opensAt": "08:00",
+          "closesAt": "21:00"
+        },
+        "sunday": {
+          "opensAtUtc": "09:00",
+          "closesAtUtc": "20:00",
+          "opensAt": "10:00",
+          "closesAt": "21:00"
+        }
+      },
+      "exceptions": [
+        {
+          "startsOn": "2026-12-13T09:00:00Z",
+          "endsOn": "2026-12-13T20:00:00Z",
+          "reason": "Aanloop feestdagen"
+        },
+        {
+          "startsOn": "2026-12-20T09:00:00Z",
+          "endsOn": "2026-12-20T20:00:00Z",
+          "reason": "Aanloop feestdagen"
+        },
+        {
+          "startsOn": "2026-12-24T07:00:00Z",
+          "endsOn": "2026-12-24T18:00:00Z",
+          "reason": "Kerstavond"
+        },
+        {
+          "startsOn": null,
+          "endsOn": "2026-12-24T23:01:00Z",
+          "reason": "1e Kerstdag"
+        },
+        {
+          "startsOn": "2026-12-26T09:00:00Z",
+          "endsOn": "2026-12-26T20:00:00Z",
+          "reason": "2e Kerstdag"
+        },
+        {
+          "startsOn": "2026-12-27T09:00:00Z",
+          "endsOn": "2026-12-27T20:00:00Z",
+          "reason": "Aanloop feestdagen"
+        },
+        {
+          "startsOn": "2026-12-31T07:00:00Z",
+          "endsOn": "2026-12-31T18:00:00Z",
+          "reason": "Oudjaarsdag"
+        },
+        {
+          "startsOn": null,
+          "endsOn": "2026-12-31T23:01:00Z",
+          "reason": "Nieuwjaarsdag"
+        },
+        {
+          "startsOn": "2027-01-03T09:00:00Z",
+          "endsOn": "2027-01-03T20:00:00Z",
+          "reason": "Feestdagen"
+        }
+      ],
+      "homeDelivery": true,
+      "collection": false,
+      "inStore": true,
+      "locationType": "SUPERMARKET",
+      "phone": null,
+      "facilities": null
+    },
+    {
+      "id": "4622",
+      "name": "Jumbo Utrecht Franciscusdreef",
+      "url": "https://www.jumbo.com/winkel/utrecht/jumbo-utrecht-franciscusdreef",
+      "street": "Franciscusdreef",
+      "houseNumber": "88",
+      "city": "UTRECHT",
+      "postalCode": "3565AD",
+      "latitude": 52.1267,
+      "longitude": 5.09324,
+      "distanceKm": 4.37,
+      "openingHours": {
+        "monday": {
+          "opensAtUtc": "07:00",
+          "closesAtUtc": "20:00",
+          "opensAt": "08:00",
+          "closesAt": "21:00"
+        },
+        "tuesday": {
+          "opensAtUtc": "07:00",
+          "closesAtUtc": "20:00",
+          "opensAt": "08:00",
+          "closesAt": "21:00"
+        },
+        "wednesday": {
+          "opensAtUtc": "07:00",
+          "closesAtUtc": "20:00",
+          "opensAt": "08:00",
+          "closesAt": "21:00"
+        },
+        "thursday": {
+          "opensAtUtc": "07:00",
+          "closesAtUtc": "20:00",
+          "opensAt": "08:00",
+          "closesAt": "21:00"
+        },
+        "friday": {
+          "opensAtUtc": "07:00",
+          "closesAtUtc": "20:00",
+          "opensAt": "08:00",
+          "closesAt": "21:00"
+        },
+        "saturday": {
+          "opensAtUtc": "07:00",
+          "closesAtUtc": "20:00",
+          "opensAt": "08:00",
+          "closesAt": "21:00"
+        },
+        "sunday": {
+          "opensAtUtc": "08:00",
+          "closesAtUtc": "19:00",
+          "opensAt": "09:00",
+          "closesAt": "20:00"
+        }
+      },
+      "exceptions": [
+        {
+          "startsOn": "2026-12-13T08:00:00Z",
+          "endsOn": "2026-12-13T19:00:00Z",
+          "reason": "Aanloop feestdagen"
+        },
+        {
+          "startsOn": "2026-12-20T08:00:00Z",
+          "endsOn": "2026-12-20T19:00:00Z",
+          "reason": "Aanloop feestdagen"
+        },
+        {
+          "startsOn": "2026-12-24T07:00:00Z",
+          "endsOn": "2026-12-24T18:00:00Z",
+          "reason": "Kerstavond"
+        },
+        {
+          "startsOn": "2026-12-25T09:00:00Z",
+          "endsOn": "2026-12-25T18:00:00Z",
+          "reason": "1e Kerstdag"
+        },
+        {
+          "startsOn": "2026-12-26T08:00:00Z",
+          "endsOn": "2026-12-26T19:00:00Z",
+          "reason": "2e Kerstdag"
+        },
+        {
+          "startsOn": "2026-12-27T08:00:00Z",
+          "endsOn": "2026-12-27T19:00:00Z",
+          "reason": "Aanloop feestdagen"
+        },
+        {
+          "startsOn": "2026-12-31T07:00:00Z",
+          "endsOn": "2026-12-31T18:00:00Z",
+          "reason": "Oudjaarsdag"
+        },
+        {
+          "startsOn": "2027-01-01T09:00:00Z",
+          "endsOn": "2027-01-01T18:00:00Z",
+          "reason": "Nieuwjaarsdag"
+        },
+        {
+          "startsOn": "2027-01-03T08:00:00Z",
+          "endsOn": "2027-01-03T19:00:00Z",
+          "reason": "Feestdagen"
+        }
+      ],
+      "homeDelivery": true,
+      "collection": true,
+      "inStore": true,
+      "locationType": "SUPERMARKET_PICK_UP_POINT",
+      "phone": null,
+      "facilities": null
+    }
+  ],
+  "totalCount": 29,
+  "totalPages": 3,
+  "page": 0
+}

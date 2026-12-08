@@ -1,0 +1,92 @@
+{
+  "data": {
+    "product": {
+      "sku": "778088ZK",
+      "title": "HEMA Lange Kaarsen Olijfgroen 12 Stuks",
+      "subtitle": null,
+      "brand": "Hema",
+      "link": "/producten/hema-lange-kaarsen-olijfgroen-12-stuks-778088ZK",
+      "image": "https://www.jumbo.com/dam-images/fit-in/360x360/Products/06112026_1793982754893_1793982759983_8721245473535_1.png",
+      "weightMeasure": "pieces",
+      "netContent": 12.0,
+      "ean": "8721245473535",
+      "rootCategory": "Non-food en HEMA",
+      "categories": [
+        {
+          "id": "006341",
+          "name": "Non-food en HEMA",
+          "path": "/producten/nonfood-en-hema/"
+        },
+        {
+          "id": "006774",
+          "name": "Wonen",
+          "path": "/producten/nonfood-en-hema/wonen/"
+        },
+        {
+          "id": "004902",
+          "name": "Kaarsen en geurstokjes",
+          "path": "/producten/nonfood-en-hema/wonen/kaarsen-en-geurstokjes/"
+        },
+        {
+          "id": "006617",
+          "name": "Lange kaarsen",
+          "path": "/producten/nonfood-en-hema/wonen/kaarsen-en-geurstokjes/lange-kaarsen/"
+        }
+      ],
+      "ingredients": [],
+      "storage": null,
+      "productAllergens": {
+        "contains": [],
+        "mayContain": []
+      },
+      "nutritionsTable": null,
+      "nutriScore": null,
+      "images": [
+        {
+          "image": "https://www.jumbo.com/dam-images/fit-in/720x720/Products/06112026_1793982754893_1793982759983_8721245473535_1.png",
+          "type": "IDShot"
+        }
+      ],
+      "manufacturer": {
+        "address": null,
+        "phone": null,
+        "website": null
+      },
+      "availability": {
+        "isAvailable": true,
+        "reason": null
+      },
+      "price": {
+        "price": 749,
+        "promoPrice": null,
+        "pricePerUnit": {
+          "price": 62,
+          "quantity": "1",
+          "unit": "pieces"
+        }
+      },
+      "promotions": [
+        {
+          "id": "3024851",
+          "tags": [
+            {
+              "text": "2+1 gratis"
+            }
+          ],
+          "start": {
+            "iso": "2026-12-02T00:01:00+01:00"
+          },
+          "end": {
+            "iso": "2026-12-13T23:59:59+01:00"
+          }
+        }
+      ],
+      "quantityDetails": {
+        "maxAmount": 99.0,
+        "minAmount": 1.0,
+        "stepAmount": 1.0,
+        "defaultAmount": 1.0
+      }
+    }
+  }
+}

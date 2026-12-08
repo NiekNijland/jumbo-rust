@@ -1,0 +1,106 @@
+{
+  "data": {
+    "searchProducts": {
+      "count": 321,
+      "start": 0,
+      "products": [
+        {
+          "sku": "293407STK",
+          "title": "Campina Langlekker Halfvolle Melk 1 L",
+          "subtitle": "1 liter",
+          "brand": "Campina",
+          "link": "/producten/campina-langlekker-halfvolle-melk-1-l-293407STK",
+          "image": "https://www.jumbo.com/dam-images/fit-in/360x360/Products/06122025_1764991185232_1764991189711_293407_STK_08712800147008_H1N1.png",
+          "weightMeasure": "ml",
+          "netContent": 1000.0,
+          "availability": {
+            "isAvailable": true,
+            "reason": null
+          },
+          "price": {
+            "price": 179,
+            "promoPrice": null,
+            "pricePerUnit": {
+              "price": 179,
+              "quantity": "1",
+              "unit": "l"
+            }
+          },
+          "promotions": []
+        },
+        {
+          "sku": "305425PAK",
+          "title": "Jumbo Houdbare Halfvolle Melk Voordeelverpakking 6 x 1 L",
+          "subtitle": "6 x 1 L",
+          "brand": "Jumbo",
+          "link": "/producten/jumbo-houdbare-halfvolle-melk-voordeelverpakking-6-x-1-l-305425PAK",
+          "image": "https://www.jumbo.com/dam-images/fit-in/360x360/Products/10082023_1691676462617_1691676504930_8711715880154_1.png",
+          "weightMeasure": "ml",
+          "netContent": 6000.0,
+          "availability": {
+            "isAvailable": true,
+            "reason": null
+          },
+          "price": {
+            "price": 485,
+            "promoPrice": null,
+            "pricePerUnit": {
+              "price": 81,
+              "quantity": "1",
+              "unit": "l"
+            }
+          },
+          "promotions": []
+        },
+        {
+          "sku": "590300PAK",
+          "title": "Campina Verse Halfvolle Melk Voordeelpak 1,5 L",
+          "subtitle": "1.5 liter",
+          "brand": "Campina",
+          "link": "/producten/campina-verse-halfvolle-melk-voordeelpak-1,5-l-590300PAK",
+          "image": "https://www.jumbo.com/dam-images/fit-in/360x360/Products/27102025_1761557574402_1761557578943_8712800006398_1.png",
+          "weightMeasure": "ml",
+          "netContent": 1500.0,
+          "availability": {
+            "isAvailable": true,
+            "reason": null
+          },
+          "price": {
+            "price": 189,
+            "promoPrice": null,
+            "pricePerUnit": {
+              "price": 126,
+              "quantity": "1",
+              "unit": "l"
+            }
+          },
+          "promotions": []
+        },
+        {
+          "sku": "771364CAN",
+          "title": "Jumbo Halfvolle Melk 2 L",
+          "subtitle": "2 L",
+          "brand": "Jumbo",
+          "link": "/producten/jumbo-halfvolle-melk-2-l-771364CAN",
+          "image": "https://www.jumbo.com/dam-images/fit-in/360x360/Products/04062026_1780558413640_1780558416607_8717228611803_1.png",
+          "weightMeasure": "ml",
+          "netContent": 2000.0,
+          "availability": {
+            "isAvailable": true,
+            "reason": null
+          },
+          "price": {
+            "price": 199,
+            "promoPrice": null,
+            "pricePerUnit": {
+              "price": 100,
+              "quantity": "1",
+              "unit": "l"
+            }
+          },
+          "promotions": []
+        }
+      ]
+    }
+  }
+}

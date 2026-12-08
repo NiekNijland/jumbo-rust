@@ -1,0 +1,118 @@
+{
+  "data": {
+    "storeV2": {
+      "storeId": "4735",
+      "name": "Jumbo Utrecht Rijnkade",
+      "websiteURL": "https://www.jumbo.com/winkel/utrecht/jumbo-utrecht-rijnkade",
+      "location": {
+        "address": {
+          "street": "Rijnkade",
+          "houseNumber": "6",
+          "city": "UTRECHT",
+          "postalCode": "3511LC"
+        },
+        "latitude": 52.089467,
+        "longitude": 5.115441
+      },
+      "openingHours": {
+        "monday": {
+          "opensAt": "07:00:00.000Z",
+          "closesAt": "20:00:00.000Z"
+        },
+        "tuesday": {
+          "opensAt": "07:00:00.000Z",
+          "closesAt": "20:00:00.000Z"
+        },
+        "wednesday": {
+          "opensAt": "07:00:00.000Z",
+          "closesAt": "20:00:00.000Z"
+        },
+        "thursday": {
+          "opensAt": "07:00:00.000Z",
+          "closesAt": "20:00:00.000Z"
+        },
+        "friday": {
+          "opensAt": "07:00:00.000Z",
+          "closesAt": "20:00:00.000Z"
+        },
+        "saturday": {
+          "opensAt": "07:00:00.000Z",
+          "closesAt": "20:00:00.000Z"
+        },
+        "sunday": {
+          "opensAt": "09:00:00.000Z",
+          "closesAt": "20:00:00.000Z"
+        },
+        "exceptions": [
+          {
+            "startsOn": "2026-12-13T09:00:00Z",
+            "endsOn": "2026-12-13T20:00:00Z",
+            "reason": "Aanloop feestdagen"
+          },
+          {
+            "startsOn": "2026-12-20T09:00:00Z",
+            "endsOn": "2026-12-20T20:00:00Z",
+            "reason": "Aanloop feestdagen"
+          },
+          {
+            "startsOn": "2026-12-24T07:00:00Z",
+            "endsOn": "2026-12-24T18:00:00Z",
+            "reason": "Kerstavond"
+          },
+          {
+            "startsOn": null,
+            "endsOn": "2026-12-24T23:01:00Z",
+            "reason": "1e Kerstdag"
+          },
+          {
+            "startsOn": "2026-12-26T09:00:00Z",
+            "endsOn": "2026-12-26T20:00:00Z",
+            "reason": "2e Kerstdag"
+          },
+          {
+            "startsOn": "2026-12-27T09:00:00Z",
+            "endsOn": "2026-12-27T20:00:00Z",
+            "reason": "Aanloop feestdagen"
+          },
+          {
+            "startsOn": "2026-12-31T07:00:00Z",
+            "endsOn": "2026-12-31T18:00:00Z",
+            "reason": "Oudjaarsdag"
+          },
+          {
+            "startsOn": null,
+            "endsOn": "2026-12-31T23:01:00Z",
+            "reason": "Nieuwjaarsdag"
+          },
+          {
+            "startsOn": "2027-01-03T09:00:00Z",
+            "endsOn": "2027-01-03T20:00:00Z",
+            "reason": "Feestdagen"
+          }
+        ]
+      },
+      "commerce": {
+        "homeDelivery": {
+          "available": true
+        },
+        "collection": {
+          "available": false
+        },
+        "inStore": {
+          "available": true
+        }
+      },
+      "contact": {
+        "phoneNumber": "0302027460"
+      },
+      "facilities": {
+        "locationType": "SUPERMARKET",
+        "pickUpType": "NONE",
+        "parking": "NO_INFO",
+        "pharmacy": false,
+        "selfScan": true,
+        "selfCheckout": false
+      }
+    }
+  }
+}
